@@ -1,0 +1,194 @@
+/* 🌤️ Base Styles */
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #fdfdfd, #f6f8fb);
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* 📦 Main App Container */
+.App {
+  width: 95%;
+  max-width: 1000px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  animation: fadeIn 0.8s ease;
+}
+
+/* 🏷️ Title */
+.App h1 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  text-align: center;
+  background: linear-gradient(90deg, #0ea5e9, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: -1px;
+}
+
+/* 🎯 Buttons */
+button {
+  padding: 12px 22px;
+  margin: 8px;
+  border: none;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 16px rgba(99,102,241,0.25);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(99,102,241,0.3);
+}
+
+/* 📂 Upload Zone */
+input[type="file"] { display: none; }
+
+.upload-label {
+  display: block;
+  padding: 30px;
+  margin: 20px 0;
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  background: #f9fafc;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 500;
+  color: #475569;
+  transition: all 0.3s ease;
+}
+
+.upload-label:hover {
+  border-color: #6366f1;
+  background: #eef2ff;
+  color: #4f46e5;
+  transform: scale(1.02);
+}
+
+/* 📝 Input Fields */
+input[type="text"] {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 14px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #f8fafc;
+  transition: all 0.25s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 4px rgba(99,102,241,0.15);
+  background: white;
+}
+
+/* 📑 Form Section */
+.form {
+  padding: 28px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+  margin-bottom: 30px;
+  animation: slideUp 0.6s ease;
+}
+
+/* 📘 Notes List */
+.note {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 24px;
+  margin: 18px 0;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+.note:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+
+.note h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.note p {
+  font-size: 15px;
+  color: #4b5563;
+  margin: 6px 0;
+}
+
+/* 📥 Download Button */
+.note a {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+  border-radius: 10px;
+  font-size: 14px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.note a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(14,165,233,0.25);
+}
+
+/* 🖊️ Edit Button */
+.note button:first-of-type {
+  background: #f59e0b;
+}
+
+.note button:first-of-type:hover {
+  background: #d97706;
+}
+
+/* 🗑️ Delete Button */
+.note button:last-of-type {
+  background: #ef4444;
+}
+
+.note button:last-of-type:hover {
+  background: #dc2626;
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px);}
+  to { opacity: 1; transform: translateY(0);}
+}
